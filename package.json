@@ -1,0 +1,28 @@
+{
+  "name": "epn-backend-vite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "http": "node --watch src/http-server.js",
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.12",
+    "supertest": "^7.3.2",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  },
+  "private": true
+}
